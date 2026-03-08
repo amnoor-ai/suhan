@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Suhan 🎉</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind config (optional extra font weights/colors) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Poppins', 'system-ui', 'sans-serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            birthdayRed: '#ef4444',
+            birthdayGold: '#fbbf24',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen text-white antialiased">
+
+  <!-- Hero Section -->
+  <section
+    class="relative h-screen overflow-hidden"
+    style="background-image: url('main.jpg'); background-size: cover; background-position: center;"
+  >
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <!-- Gradient Glow -->
+    <div class="pointer-events-none absolute -left-32 top-10 h-72 w-72 rounded-full bg-birthdayRed/40 blur-3xl"></div>
+    <div class="pointer-events-none absolute -right-32 bottom-10 h-72 w-72 rounded-full bg-birthdayGold/40 blur-3xl"></div>
+
+    <div class="relative z-10 flex h-full flex-col">
+      <!-- Top bar -->
+      <header class="flex items-center justify-between px-6 pt-6 sm:px-10">
+        <div class="flex items-center gap-2">
+          <div class="h-9 w-9 rounded-full border border-white/20 bg-gradient-to-br from-birthdayRed to-birthdayGold shadow-lg shadow-birthdayRed/40"></div>
+          <span class="text-xs font-semibold tracking-[0.25em] text-white/70 uppercase">
+            For Suhan · With Love
+          </span>
+        </div>
+        <div class="rounded-full border border-white/15 bg-white/5 px-4 py-1 text-[11px] font-medium uppercase tracking-[0.2em] text-white/80 backdrop-blur">
+          Main Character Energy
+        </div>
+      </header>
+
+      <!-- Hero content -->
+      <div class="flex flex-1 items-center px-6 pb-16 pt-10 sm:px-10">
+        <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 lg:flex-row lg:items-end">
+          <div class="max-w-3xl" data-animate="fade-up">
+            <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1 text-xs font-medium uppercase tracking-[0.25em] text-white/80 backdrop-blur">
+              <span class="h-1.5 w-1.5 rounded-full bg-birthdayGold shadow-[0_0_12px_#fbbf24]"></span>
+              Birthday Broadcast · Live and Unfiltered
+            </p>
+            <h1 class="font-display text-4xl leading-[1.05] sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+              <span class="block text-birthdayGold drop-shadow-[0_0_25px_rgba(251,191,36,0.7)]">
+                HAPPY BIRTHDAY
+              </span>
+              <span
+                class="mt-2 block bg-gradient-to-br from-white via-birthdayGold to-birthdayRed bg-clip-text text-transparent glitch-text"
+                data-text="SUHAN"
+              >
+                SUHAN
+              </span>
+            </h1>
+            <p class="mt-5 text-base font-medium uppercase tracking-[0.3em] text-white/80 sm:text-sm">
+              The Brightest Star · Unapologetically the main event
+            </p>
+            <p class="mt-6 max-w-xl text-sm text-white/80 sm:text-base">
+              Tonight, the world runs on your chaos, your laugh, and that unstoppable energy you bring everywhere.
+              This little corner of the internet is built to celebrate every bit of it.
+            </p>
+          </div>
+
+          <div
+            class="mt-6 flex flex-1 flex-col items-end gap-4 lg:mt-0"
+            data-animate="fade-up"
+          >
+            <div class="glass-card rounded-3xl border border-white/15 bg-black/40 px-5 py-4 text-xs text-white/80 shadow-xl backdrop-blur">
+              <p class="font-semibold text-birthdayGold">
+                Today&apos;s Forecast:
+              </p>
+              <p class="mt-1">
+                100% chance of laughter, unsolicited dance breaks, and you stealing every spotlight in a 50-mile radius.
+              </p>
+            </div>
+            <div class="flex items-center gap-3 text-[11px] text-white/70">
+              <div class="flex -space-x-2">
+                <div class="h-6 w-6 rounded-full border border-black/30 bg-birthdayRed/80 shadow-lg shadow-birthdayRed/50"></div>
+                <div class="h-6 w-6 rounded-full border border-black/30 bg-birthdayGold/80 shadow-lg shadow-birthdayGold/50"></div>
+              </div>
+              <span class="uppercase tracking-[0.25em]">
+                Crowd: Cheering in your honor
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro / Anchor Section -->
+  <section class="relative border-b border-white/10 bg-black/70 px-6 py-10 sm:px-10">
+      <div class="mx-auto flex max-w-5xl flex-col gap-6 md:flex-row md:items-center" data-animate="fade-up">
+        <div class="flex-1">
+          <h2 class="font-display text-xl font-semibold tracking-tight text-birthdayGold sm:text-2xl">
+            System Override: Suhan Edition.
+          </h2>
+          <p class="mt-3 text-sm text-white/80 sm:text-base">
+            This is what happens when a &quot;professional overthinker&quot; finally accepts that, yes, she is the main
+            plot line. Not a side character. Not an extra. The only one of one—documented in high definition for future
+            arguments.
+          </p>
+        </div>
+        <div class="glass-card flex w-full flex-col gap-2 rounded-2xl border border-white/15 bg-gradient-to-br from-white/5 via-birthdayRed/10 to-birthdayGold/10 p-4 text-xs text-white/80 shadow-lg md:w-64">
+        <div class="flex items-center justify-between">
+          <span class="uppercase tracking-[0.25em] text-[10px] text-white/60">Stats</span>
+          <span class="rounded-full bg-black/60 px-3 py-0.5 text-[10px] uppercase tracking-[0.2em] text-birthdayGold">
+            Live
+          </span>
+        </div>
+        <div class="mt-1 grid grid-cols-3 gap-3 text-[11px]">
+          <div>
+            <p class="text-white/55 uppercase tracking-[0.16em]">Aura</p>
+            <p class="mt-1 font-semibold text-white">Infinite</p>
+          </div>
+          <div>
+            <p class="text-white/55 uppercase tracking-[0.16em]">Vibe</p>
+            <p class="mt-1 font-semibold text-birthdayRed">Overclocked</p>
+          </div>
+          <div>
+            <p class="text-white/55 uppercase tracking-[0.16em]">Energy</p>
+            <p class="mt-1 font-semibold text-birthdayGold">Top Tier</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pull Quote 1 -->
+  <section class="px-6 py-12 sm:px-10">
+    <div
+      class="glass-card mx-auto max-w-4xl rounded-3xl border border-white/10 bg-gradient-to-br from-birthdayRed/20 via-black/80 to-birthdayGold/20 p-7 text-center shadow-[0_0_50px_rgba(0,0,0,0.8)] backdrop-blur"
+      data-animate="fade-up"
+    >
+      <p class="font-display text-xl leading-snug text-white sm:text-2xl md:text-3xl">
+        “To the girl who brings the energy of a stadium to a quiet room—Happy Birthday, Suhan!”
+      </p>
+      <p class="mt-3 text-xs uppercase tracking-[0.22em] text-birthdayGold">
+        The world, every time you walk in
+      </p>
+    </div>
+  </section>
+
+  <!-- Media Gallery Section -->
+  <section class="px-6 pb-16 sm:px-10">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-6 flex items-end justify-between gap-4" data-animate="fade-up">
+        <div>
+          <h2 class="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
+            The Suhan Highlight Reel
+          </h2>
+          <p class="mt-2 text-sm text-white/70 sm:text-base">
+            Snapshots and live moments that prove it: you don&apos;t just have main character energy—
+            you are the entire season premiere.
+          </p>
+        </div>
+        <div class="hidden text-xs text-white/60 sm:block">
+          <span class="rounded-full bg-white/5 px-3 py-1 uppercase tracking-[0.2em]">
+            Scroll &amp; hover to relive it
+          </span>
+        </div>
+      </div>
+
+      <!-- IMPORTANT:
+           Replace the src values below with your EXACT filenames (including spaces and extension)
+           from this folder. Keep the structure; just change src, alt, and optionally captions.
+      -->
+
+      <div
+        class="grid auto-rows-[210px] gap-4 md:auto-rows-[230px] md:grid-cols-4"
+      >
+        <!-- Item 1 (Feature video) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-xl transition-transform duration-300 hover:border-birthdayGold/60 md:col-span-2 md:row-span-2"
+          data-animate="fade-up"
+        >
+          <video
+            src="46165.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-85"></div>
+          <div class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3">
+            <div>
+              <p class="text-xs font-medium uppercase tracking-[0.22em] text-birthdayGold">
+                Scene Stealer
+              </p>
+              <p class="mt-1 text-sm font-semibold">
+                The moment the room forgot anyone else was there.
+              </p>
+            </div>
+            <span
+              class="rounded-full bg-black/70 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-white/80 border border-white/20"
+            >
+              Live Photo
+            </span>
+          </div>
+        </article>
+
+        <!-- Item 2 (Photo) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70"
+          data-animate="fade-up"
+        >
+          <img
+            src="45981.jpg"
+            alt="Suhan laughing, pure chaos and joy"
+            class="h-full w-full object-cover"
+          />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80"></div>
+          <div class="absolute inset-x-3 bottom-3 text-xs">
+            <p class="font-semibold text-birthdayGold">Unfiltered main‑character joy</p>
+            <p class="text-[11px] text-white/80">
+              When your laugh turns the volume up on everyone else&apos;s happiness.
+            </p>
+          </div>
+        </article>
+
+        <!-- Item 3 (Video) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70"
+          data-animate="fade-up"
+        >
+          <video
+            src="46161.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80"></div>
+          <div class="absolute inset-x-3 bottom-3 text-xs">
+            <p class="font-semibold text-birthdayGold">Main character soundtrack</p>
+            <p class="text-[11px] text-white/80">
+              The kind of moment that should come with its own movie trailer.
+            </p>
+          </div>
+        </article>
+
+        <!-- Item 4 (Tall photo) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70 md:row-span-2"
+          data-animate="fade-up"
+        >
+          <img
+            src="45986.jpg"
+            alt="Suhan posing like the star she is"
+            class="h-full w-full object-cover"
+          />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent opacity-90"></div>
+          <div class="absolute inset-x-4 bottom-4 text-xs">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.32em] text-birthdayRed">
+              The Brightest Star
+            </p>
+            <p class="mt-1 text-sm text-white/85">
+              Not just taking pictures—documenting a whole era of you.
+            </p>
+          </div>
+        </article>
+
+        <!-- Item 5 (Wide video) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70 md:col-span-2"
+          data-animate="fade-up"
+        >
+          <video
+            src="46157.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80"></div>
+          <div class="absolute inset-x-4 bottom-4 flex items-center justify-between text-xs">
+            <div>
+              <p class="font-semibold text-birthdayGold">Chaos, but make it iconic</p>
+              <p class="text-[11px] text-white/80">
+                The kind of clip your friends replay every time they need a mood boost.
+              </p>
+            </div>
+            <span class="rounded-full bg-black/70 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-white/70 border border-white/20">
+              Replay x100
+            </span>
+          </div>
+        </article>
+
+        <!-- Item 6 (Photo) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70"
+          data-animate="fade-up"
+        >
+          <img
+            src="46002.jpg"
+            alt="Soft, quiet moment of Suhan"
+            class="h-full w-full object-cover"
+          />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-85"></div>
+          <div class="absolute inset-x-3 bottom-3 text-xs">
+            <p class="font-semibold text-birthdayGold">The soft side of the storm</p>
+            <p class="text-[11px] text-white/80">
+              Proof that even when you&apos;re quiet, the room still orbits you.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extended Hype Archive -->
+  <section class="px-6 pb-16 sm:px-10">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-6 flex items-center justify-between gap-3" data-animate="fade-up">
+        <h2 class="font-display text-xl font-semibold tracking-tight sm:text-2xl">
+          Deep Cut Hype Archive
+        </h2>
+        <p class="hidden text-xs text-white/60 sm:block">
+          Every extra clip, every side quest, every late-night energy spike.
+        </p>
+      </div>
+
+      <div class="grid auto-rows-[210px] gap-4 md:auto-rows-[220px] md:grid-cols-4">
+        <!-- Extra video 1 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="45992.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 2 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="45994.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 3 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46085.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 4 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46089.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 5 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46093.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 6 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46097.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 7 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46101.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 8 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46105.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 9 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46109.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 10 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46113.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 11 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46117.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 12 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46121.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 13 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46125.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 14 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46129.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 15 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46133.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 16 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70" data-animate="fade-up">
+          <video
+            src="46137.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+
+        <!-- Extra video 17 -->
+        <article class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70" data-animate="fade-up">
+          <video
+            src="46141.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pull Quote 2 -->
+  <section class="px-6 pb-14 sm:px-10">
+    <div
+      class="glass-card mx-auto max-w-4xl rounded-3xl border border-white/10 bg-gradient-to-tr from-birthdayGold/20 via-black/85 to-birthdayRed/20 p-7 text-center shadow-[0_0_50px_rgba(0,0,0,0.85)] backdrop-blur"
+      data-animate="fade-up"
+    >
+      <p class="font-display text-xl leading-snug text-white sm:text-2xl md:text-3xl">
+        “Distance may keep us in different places, but your heart is always felt right here.”
+      </p>
+      <p class="mt-3 text-xs uppercase tracking-[0.22em] text-birthdayGold">
+        No matter the miles, your energy travels
+      </p>
+    </div>
+  </section>
+
+  <!-- Second Media Row / Bento Extension (optional extra media) -->
+  <section class="px-6 pb-16 sm:px-10">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-6 flex items-center justify-between gap-3" data-animate="fade-up">
+        <h2 class="font-display text-xl font-semibold tracking-tight sm:text-2xl">
+          Bonus Level: Outtakes &amp; Inside Jokes
+        </h2>
+        <p class="hidden text-xs text-white/60 sm:block">
+          For the memories that make zero sense to anyone else—and that&apos;s the point.
+        </p>
+      </div>
+
+      <div class="grid auto-rows-[210px] gap-4 md:auto-rows-[230px] md:grid-cols-3">
+        <!-- Item 7 -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70"
+          data-animate="fade-up"
+        >
+          <video
+            src="46149.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-85"></div>
+          <div class="absolute inset-x-3 bottom-3 text-xs">
+            <p class="font-semibold text-birthdayGold">Inside joke, outside volume</p>
+            <p class="text-[11px] text-white/80">
+              The &quot;you had to be there&quot; moment that somehow still makes everyone laugh.
+            </p>
+          </div>
+        </article>
+
+        <!-- Item 7.5 (Extra hype video) -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70"
+          data-animate="fade-up"
+        >
+          <video
+            src="46145.mp4"
+            class="h-full w-full object-cover"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-85"></div>
+          <div class="absolute inset-x-3 bottom-3 text-xs">
+            <p class="font-semibold text-birthdayGold">System override in motion</p>
+            <p class="text-[11px] text-white/80">
+              The clip that proves you&apos;re the only one of one.
+            </p>
+          </div>
+        </article>
+
+        <!-- Item 8 -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayRed/70 md:col-span-2"
+          data-animate="fade-up"
+        >
+          <img
+            src="46005.jpg"
+            alt="Group shot with Suhan at the center"
+            class="h-full w-full object-cover"
+          />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-90"></div>
+          <div class="absolute inset-x-4 bottom-4 flex items-center justify-between text-xs">
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-[0.26em] text-birthdayRed">
+                Gravity Check
+              </p>
+              <p class="mt-1 text-sm text-white/85">
+                Funny how every group picture still ends up orbiting you.
+              </p>
+            </div>
+            <span class="rounded-full bg-black/70 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-white/80 border border-white/20">
+              Center of the frame
+            </span>
+          </div>
+        </article>
+
+        <!-- Item 9 -->
+        <article
+          class="media-card glass-card group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-lg transition-transform duration-300 hover:border-birthdayGold/70"
+          data-animate="fade-up"
+        >
+          <img
+            src="45981.jpg"
+            alt="A quiet candid of Suhan, soft light"
+            class="h-full w-full object-cover"
+          />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-85"></div>
+          <div class="absolute inset-x-3 bottom-3 text-xs">
+            <p class="font-semibold text-birthdayGold">Chaos, kindness, and calm</p>
+            <p class="text-[11px] text-white/80">
+              When the loudest person in the room is also the safest place to land.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pull Quote 3 -->
+  <section class="px-6 pb-16 sm:px-10">
+    <div
+      class="glass-card mx-auto max-w-4xl rounded-3xl border border-white/10 bg-gradient-to-br from-birthdayRed/25 via-black/85 to-birthdayGold/25 p-7 text-center shadow-[0_0_60px_rgba(0,0,0,0.9)] backdrop-blur"
+      data-animate="fade-up"
+    >
+      <p class="font-display text-xl leading-snug text-white sm:text-2xl md:text-3xl">
+        “Suhan: A rare mix of chaos, kindness, and pure 100% main-character energy.”
+      </p>
+      <p class="mt-3 text-xs uppercase tracking-[0.22em] text-birthdayGold">
+        Certified one-of-one
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+
+  <!-- Media Lightbox -->
+  <div
+    id="media-lightbox"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm"
+  >
+    <div class="absolute inset-0" data-lightbox-close></div>
+    <div class="relative z-10 mx-auto flex w-full max-w-5xl justify-center px-4">
+      <div class="glass-card relative w-full overflow-hidden rounded-3xl border border-white/20 bg-black/60 p-3 shadow-2xl">
+        <button
+          id="media-lightbox-close"
+          class="absolute right-4 top-4 rounded-full bg-black/70 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-white/80 border border-white/20"
+        >
+          Close
+        </button>
+        <img
+          id="media-lightbox-image"
+          alt="Expanded media"
+          class="hidden h-full max-h-[80vh] w-full object-contain"
+        />
+        <video
+          id="media-lightbox-video"
+          class="hidden h-full max-h-[80vh] w-full object-contain"
+          controls
+        ></video>
+      </div>
+    </div>
+  </div>
+
+  <footer class="border-t border-white/10 bg-black/90 px-6 py-8 sm:px-10">
+    <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 text-xs text-white/60 sm:flex-row">
+      <div class="flex items-center gap-2">
+        <span class="h-2 w-2 rounded-full bg-birthdayRed shadow-[0_0_14px_#ef4444]"></span>
+        <span class="uppercase tracking-[0.26em]">
+          Made with love for Suhan
+        </span>
+      </div>
+      <div class="flex items-center gap-3 text-[11px]">
+        <span class="rounded-full bg-white/5 px-3 py-1 uppercase tracking-[0.2em]">
+          Main Character Mode: ON
+        </span>
+        <span class="hidden text-white/50 sm:inline">
+          From wherever we are &mdash; straight to your little corner of the world.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Hype Button + Audio -->
+  <audio id="hype-audio" src="hype.mp3" loop></audio>
+  <button
+    id="hype-toggle"
+    class="fixed bottom-6 right-6 z-40 flex items-center gap-2 rounded-full bg-gradient-to-r from-birthdayRed to-birthdayGold px-5 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-black shadow-xl shadow-birthdayRed/40 hover:shadow-2xl hover:shadow-birthdayGold/40 focus:outline-none"
+  >
+    <span class="h-2 w-2 rounded-full bg-black/70"></span>
+    <span data-label>Play Hype</span>
+  </button>
+
+  <!-- Custom JS -->
+  <script src="main.js"></script>
+</body>
+</html>
+
